@@ -1,1 +1,1 @@
-Welcome to the e-promo-analytics-p wiki!
+Доступы к документам через почту gsuit.
